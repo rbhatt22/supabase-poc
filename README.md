@@ -132,6 +132,54 @@ node scripts/answerQuestion.mjs "What strategy was discussed in the episode?"
 - No `package.json` script aliases are defined yet.
 - The embedding script handles only one batch per execution.
 
+## This is how it runs
+
+running scripts/embedChunks.mjs to embed chunks
+```
+MacBook-Pro:supabase-poc rbhatt22$ node scripts/embedChunks.mjs
+⚠️  Node.js 18 and below are deprecated and will no longer be supported in future versions of @supabase/supabase-js. Please upgrade to Node.js 20 or later. For more information, visit: https://github.com/orgs/supabase/discussions/37217
+Using local Ollama model: all-minilm
+Fetching chunks without embeddings...
+Found 3 chunk(s). Generating embeddings...
+Updated chunk 1/3: 3315bad4-50a1-47c5-8bb8-7e23680e6755
+Updated chunk 2/3: d19c7f07-0b8b-42b9-a639-eda35847f399
+Updated chunk 3/3: fc430562-126a-4f1f-b166-579122fa51f0
+Done.
+```
+
+running scripts/answerQuestion.mjs to retrieve most relevant chunks and then generate the asnwer
+```
+MacBook-Pro:supabase-poc rbhatt22$ node scripts/answerQuestion.mjs "what investing strategy is being explained?"
+⚠️  Node.js 18 and below are deprecated and will no longer be supported in future versions of @supabase/supabase-js. Please upgrade to Node.js 20 or later. For more information, visit: https://github.com/orgs/supabase/discussions/37217
+Embedding model: all-minilm
+Chat model: gemma3:4b
+Retrieving relevant chunks...
+
+
+==============================
+Question: what investing strategy is being explained?
+==============================
+
+Answer:
+The investing strategy being explained is to buy a house every two to three years, fix it up, move out, and repeat this process four to five times. It involves saving 3.5% for the first property and focuses on cash flow, equity building, and tax benefits.
+
+==============================
+Retrieved Chunks Used
+==============================
+
+Chunk 1
+Chunk Index : 0
+Similarity  : 0.4439
+This is the most boring way to get rich with rentals. It is not flashy. It’s not sexy, but it really works and it actually doesn’t even take that long. In fact, this might be one of the quickest episodes we’ve done just because of how easy this strategy is to explain. And the good thing is that it works for people who have never owned a property and it works for those who own entire portfolios. The reality is that anyone, yes, even you watching or listening to this right now can copy the same steps I’m going to outline to build wealth through real estate. I’ll walk through each step and I’ll show you the math behind how this under the radar boring investing strategy turns average Americans into millionaires. I know it does sound almost too good to be true, but savvy investors have been using this strategy for decades. This is the most boring way to get rich with rentals.
+
+----------------------------------------
+
+Chunk 2
+Chunk Index : 1
+Similarity  : 0.4095
+Hey everyone. Welcome to the BiggerPockets Podcast. I’m Dave Meyer, chief investment officer at BiggerPockets. And today we’re talking about one of my favorite strategies and one of my fundamental beliefs about investing in real estate, which is that boring is better. I’m going to lay it out for you and stay with me because before you decide that it’s overly simple or this is not something that you can achieve, I’m also going to share with you and I’m actually going to walk you through steps and examples about how most average people, average Americans can actually pull this off. So here it is. Buy a house every two to three years, move into it, fix it up a little bit, move out and repeat that four to five times. I know it might not sound that impressive compared to these influencers claiming that they own thousands of units.
+```
+
 ## License
 
 MIT
