@@ -177,8 +177,12 @@ This is the most boring way to get rich with rentals. It is not flashy. It’s n
 Chunk 2
 Chunk Index : 1
 Similarity  : 0.4095
-Hey everyone. Welcome to the BiggerPockets Podcast. I’m Dave Meyer, chief investment officer at BiggerPockets. And today we’re talking about one of my favorite strategies and one of my fundamental beliefs about investing in real estate, which is that boring is better. I’m going to lay it out for you and stay with me because before you decide that it’s overly simple or this is not something that you can achieve, I’m also going to share with you and I’m actually going to walk you through steps and examples about how most average people, average Americans can actually pull this off. So here it is. Buy a house every two to three years, move into it, fix it up a little bit, move out and repeat that four to five times. I know it might not sound that impressive compared to these influencers claiming that they own thousands of units.
+Hey everyone. Welcome to the xxx Podcast. I’m xxx, chief investment officer at xxx. And today we’re talking about one of my favorite strategies and one of my fundamental beliefs about investing in real estate, which is that boring is better. I’m going to lay it out for you and stay with me because before you decide that it’s overly simple or this is not something that you can achieve, I’m also going to share with you and I’m actually going to walk you through steps and examples about how most average people, average Americans can actually pull this off. So here it is. Buy a house every two to three years, move into it, fix it up a little bit, move out and repeat that four to five times. I know it might not sound that impressive compared to these influencers claiming that they own thousands of units.
 ```
+
+## What's next
+Build an ingestion pipeline to fetch transcripts/documents/articales safely and chunk/embed them and then store in Supabase.
+That will populate Supbase with chunks.
 
 ## License
 
